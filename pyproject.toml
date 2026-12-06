@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nbrain-mena-logistics-wasl-dispatch"
+version = "1.0.0"
+description = "Saudi TGA Wasl cold-chain, UK TfL PHV compliance, WGS84 Vincenty & last-mile COD ledger MCP"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+  {name = "Eng. Nadeem Mohamed Badr El-Din", email = "hi@nadeembadr.com"}
+]
+keywords = ["saudi-wasl", "tga", "cold-chain", "tfl-phv", "vincenty", "wgs84", "cod-logistics", "mcp", "nbrain"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+]
+
+[project.urls]
+Homepage = "https://nbra.in"
+Author = "https://nadeembadr.com"
+Repository = "https://github.com/NBrain-Studio/nbrain-mena-logistics-wasl-dispatch"
+
+[project.scripts]
+nbrain-logistics-wasl-mcp = "nbrain_mena_logistics_wasl_dispatch.mcp_server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

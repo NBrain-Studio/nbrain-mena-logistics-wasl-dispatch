@@ -1,0 +1,12 @@
+{
+  "projectTitle": "nbrain-mena-logistics-wasl-dispatch: Saudi TGA Wasl Telematics, UK TfL PHV Dispatch, WGS84 Vincenty & COD Reconciliation Engine",
+  "description": "Saudi TGA Wasl cold-chain, UK TfL PHV compliance, WGS84 Vincenty & last-mile COD ledger MCP",
+  "folders": [
+    "src",
+    "tests"
+  ],
+  "rules": [
+    "Never pass IEEE-754 binary float to monetary, emissions, or clinical confidence validators; pass Decimal or string.",
+    "Run python -m unittest discover -s tests -v before every release."
+  ]
+}

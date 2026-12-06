@@ -1,0 +1,8 @@
+# nbrain-mena-logistics-wasl-dispatch
+
+> Saudi TGA Wasl cold-chain, UK TfL PHV compliance, WGS84 Vincenty & last-mile COD ledger MCP
+
+## Core Files
+- [README.md](https://github.com/NBrain-Studio/nbrain-mena-logistics-wasl-dispatch/blob/main/README.md): Complete API, CLI, and MCP usage guide.
+- [AGENTS.md](https://github.com/NBrain-Studio/nbrain-mena-logistics-wasl-dispatch/blob/main/AGENTS.md): Coding agent instructions and invariants.
+- [server.json](https://github.com/NBrain-Studio/nbrain-mena-logistics-wasl-dispatch/blob/main/server.json): Official Model Context Protocol Registry manifest.

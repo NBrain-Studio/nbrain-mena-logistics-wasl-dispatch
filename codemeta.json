@@ -1,0 +1,42 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "name": "nbrain-mena-logistics-wasl-dispatch",
+  "version": "1.0.0",
+  "description": "Saudi TGA Wasl cold-chain, UK TfL PHV compliance, WGS84 Vincenty & last-mile COD ledger MCP",
+  "license": "https://spdx.org/licenses/MIT.html",
+  "codeRepository": "https://github.com/NBrain-Studio/nbrain-mena-logistics-wasl-dispatch",
+  "programmingLanguage": [
+    "Python",
+    "Rust"
+  ],
+  "operatingSystem": [
+    "Linux",
+    "Windows",
+    "macOS"
+  ],
+  "author": [
+    {
+      "@type": "Person",
+      "givenName": "Nadeem Mohamed",
+      "familyName": "Badr El-Din",
+      "@id": "https://orcid.org/0009-0005-5836-2631",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "NBrain",
+        "url": "https://nbra.in"
+      }
+    }
+  ],
+  "keywords": [
+    "saudi-wasl",
+    "tga",
+    "cold-chain",
+    "tfl-phv",
+    "vincenty",
+    "wgs84",
+    "cod-logistics",
+    "mcp",
+    "nbrain"
+  ]
+}
